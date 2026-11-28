@@ -5,5 +5,5 @@ type LoadingSkeletonProps = {
 };
 
 export function LoadingSkeleton({ className }: LoadingSkeletonProps) {
-  return <div className={cn('animate-pulse rounded-2xl bg-gradient-to-r from-[#eef8f5] via-[#f5f1e7] to-[#e8f3ef] bg-[length:200%_100%]', className)} />;
+  return <div className={cn('animate-pulse rounded-2xl bg-gradient-to-r from-[#E8F0D8] via-[#D8E3C9] to-[#E8F0D8] bg-[length:200%_100%]', className)} />;
 }
