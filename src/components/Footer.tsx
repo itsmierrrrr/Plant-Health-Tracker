@@ -4,16 +4,16 @@ import { BotanicalImage } from './BotanicalImage';
 
 export function Footer() {
   return (
-    <footer className="border-t border-[#dfe5d9] bg-[#fffdf7]">
+    <footer className="border-t border-[#D8E3C9] bg-[#FFFDF8]">
       <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-6 px-4 py-8 sm:flex-row sm:px-6 lg:px-8">
         <div className="flex items-center gap-3">
-          <span className="flex h-11 w-11 items-center justify-center rounded-2xl bg-[#347c70] text-[#fffdf7] shadow-lg shadow-[#347c70]/20">
+          <span className="flex h-11 w-11 items-center justify-center rounded-2xl bg-[#476B49] text-[#FFFDF8] shadow-lg shadow-[#476B49]/20">
             <Sprout className="h-6 w-6" strokeWidth={1.8} />
           </span>
 
           <div>
-            <h3 className="font-display text-lg font-semibold text-[#20312f]">Plant Pulse</h3>
-            <p className="text-sm text-[#708079]">Smart care for every plant.</p>
+            <h3 className="font-display text-lg font-semibold text-[#1F3B2E]">Plant Pulse</h3>
+            <p className="text-sm text-[#476B49]">Smart care for every plant.</p>
           </div>
         </div>
 
@@ -44,8 +44,8 @@ export function Footer() {
         </nav>
       </div>
 
-      <div className="border-t border-[#dfe5d9]">
-        <div className="mx-auto max-w-7xl px-4 py-4 text-center text-sm text-[#708079] sm:px-6 lg:px-8">
+      <div className="border-t border-[#D8E3C9]">
+        <div className="mx-auto max-w-7xl px-4 py-4 text-center text-sm text-[#476B49] sm:px-6 lg:px-8">
           © {new Date().getFullYear()} Plant Pulse. All rights reserved.
         </div>
       </div>
