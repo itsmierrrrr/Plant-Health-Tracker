@@ -12,12 +12,12 @@ type EmptyStateProps = {
 
 export function EmptyState({ icon: Icon, title, description, actionLabel, className, ...buttonProps }: EmptyStateProps) {
   return (
-    <div className={cn('rounded-3xl border border-dashed border-[#dfe5d9] bg-[#f5f1e7] p-10 text-center', className)}>
-      <div className="mx-auto mb-4 inline-flex h-16 w-16 items-center justify-center rounded-3xl bg-[#e8f3ef] text-[#347c70] ring-1 ring-inset ring-[#b5ddd3]">
+    <div className={cn('rounded-3xl border border-dashed border-[#D8E3C9] bg-[#D8E3C9] p-10 text-center', className)}>
+      <div className="mx-auto mb-4 inline-flex h-16 w-16 items-center justify-center rounded-3xl bg-[#E8F0D8] text-[#476B49] ring-1 ring-inset ring-[#D8E3C9]">
         <Icon className="h-8 w-8" />
       </div>
-      <h3 className="text-2xl font-semibold text-[#20312f]">{title}</h3>
-      <p className="mx-auto mt-3 max-w-xl text-[#526460]">{description}</p>
+      <h3 className="text-2xl font-semibold text-[#1F3B2E]">{title}</h3>
+      <p className="mx-auto mt-3 max-w-xl text-[#1F3B2E]">{description}</p>
       {actionLabel ? (
         <button
           type="button"
