@@ -10,12 +10,12 @@ type FeatureCardProps = {
 
 export function FeatureCard({ icon: Icon, title, description, className }: FeatureCardProps) {
   return (
-    <article className={cn('group rounded-3xl border border-[#dfe5d9] bg-[#f5f1e7] p-6 shadow-soft backdrop-blur transition duration-300 hover:-translate-y-1 hover:border-[#86c4b7] hover:bg-[#eef8f5]', className)}>
-      <div className="mb-4 inline-flex h-12 w-12 items-center justify-center rounded-2xl bg-gradient-to-br from-[#347c70]/20 to-[#86c4b7]/30 text-[#347c70] ring-1 ring-inset ring-[#b5ddd3] transition group-hover:scale-105">
+    <article className={cn('group rounded-3xl border border-[#D8E3C9] bg-[#D8E3C9] p-6 shadow-soft backdrop-blur transition duration-300 hover:-translate-y-1 hover:border-[#D8E3C9] hover:bg-[#E8F0D8]', className)}>
+      <div className="mb-4 inline-flex h-12 w-12 items-center justify-center rounded-2xl bg-gradient-to-br from-[#476B49]/20 to-[#D8E3C9]/30 text-[#476B49] ring-1 ring-inset ring-[#D8E3C9] transition group-hover:scale-105">
         <Icon className="h-6 w-6" />
       </div>
-      <h3 className="text-xl font-semibold text-[#20312f]">{title}</h3>
-      <p className="mt-3 leading-7 text-[#526460]">{description}</p>
+      <h3 className="text-xl font-semibold text-[#1F3B2E]">{title}</h3>
+      <p className="mt-3 leading-7 text-[#1F3B2E]">{description}</p>
     </article>
   );
 }
