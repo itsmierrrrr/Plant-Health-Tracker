@@ -1,4 +1,4 @@
-import { Facebook, Instagram, Mail, PhoneCall, Sprout } from 'lucide-react';
+import { Facebook, Instagram, Mail, PhoneCall } from 'lucide-react';
 import { FaXTwitter } from 'react-icons/fa6';
 import { BotanicalImage } from './BotanicalImage';
 
@@ -7,9 +7,7 @@ export function Footer() {
     <footer className="border-t border-[#D8E3C9] bg-[#FFFDF8]">
       <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-6 px-4 py-8 sm:flex-row sm:px-6 lg:px-8">
         <div className="flex items-center gap-3">
-          <span className="flex h-11 w-11 items-center justify-center rounded-2xl bg-[#476B49] text-[#FFFDF8] shadow-lg shadow-[#476B49]/20">
-            <Sprout className="h-6 w-6" strokeWidth={1.8} />
-          </span>
+          <img src="/logo-mark.png" alt="" className="h-11 w-11 shrink-0 object-contain" />
 
           <div>
             <h3 className="font-display text-lg font-semibold text-[#1F3B2E]">Plant Pulse</h3>
