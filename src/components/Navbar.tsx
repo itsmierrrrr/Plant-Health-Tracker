@@ -1,8 +1,8 @@
 import { cn } from '../utils/cn';
 import { useAuth } from '../contexts/AuthContext';
-import { Menu, LogOut, Sprout, UserCircle2, X } from 'lucide-react';
+import { Menu, LogOut, UserCircle2, X } from 'lucide-react';
 import { useState } from 'react';
-import { NavLink, useNavigate } from 'react-router-dom';
+import { NavLink, useLocation, useNavigate } from 'react-router-dom';
 
 const publicNavigationItems = [{ label: 'Home', to: '/' }];
 
@@ -16,6 +16,7 @@ const privateNavigationItems = [
 export function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
   const { isAuthenticated, user, logout } = useAuth();
+  const isLandingPage = useLocation().pathname === '/';
   const navigate = useNavigate();
 
   const navigationItems = isAuthenticated
@@ -28,13 +29,18 @@ export function Navbar() {
   }
 
   return (
-    <header className="sticky top-0 z-50 border-b border-[#D8E3C9] bg-[#FFFDF8]/90 backdrop-blur-xl">
+    <header
+      className={cn(
+        'sticky top-0 z-50 border-b',
+        isLandingPage
+          ? 'border-transparent bg-transparent'
+          : 'border-[#D8E3C9] bg-[#FFFDF8]/90 backdrop-brightness-0 '
+      )}
+    >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="flex h-20 items-center justify-between gap-4">
           <NavLink to="/" className="flex items-center gap-3">
-            <span className="flex h-11 w-11 items-center justify-center rounded-2xl bg-[#476B49] text-[#FFFDF8] shadow-lg shadow-[#476B49]/20">
-              <Sprout className="h-6 w-6" />
-            </span>
+            <img src="/logo-mark.png" alt="" className="h-11 w-11 shrink-0 object-contain" />
             <div className="leading-tight">
               <p className="text-[0.65rem] font-semibold uppercase tracking-[0.25em] text-[#476B49]">AI plant health tracker</p>
               <p className="font-display text-lg font-semibold text-[#1F3B2E]">Plant Pulse</p>
