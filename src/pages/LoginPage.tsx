@@ -81,7 +81,7 @@ export function LoginPage() {
 
   return (
     <PageContainer className="grid min-h-[calc(100vh-8rem)] items-stretch py-10 lg:grid-cols-2 lg:gap-10">
-      <div className="flex h-full flex-col rounded-[2rem] border border-[#dfe5d9] bg-[#fffdf7] p-3 shadow-soft">
+      <div className="flex h-full flex-col rounded-[2rem] border border-[#D8E3C9] bg-[#FFFDF8] p-3 shadow-soft">
         <BotanicalImage
           alt="Bright green leaves in a sunlit indoor garden"
           label="A calmer way to care"
@@ -89,14 +89,14 @@ export function LoginPage() {
           aspectClassName="aspect-[4/3]"
         />
         <div className="space-y-6 px-3 pb-3 pt-6">
-          <div className="inline-flex items-center gap-2 rounded-full border border-[#b5ddd3] bg-[#eef8f5] px-4 py-2 text-sm font-medium text-[#347c70]">
+          <div className="inline-flex items-center gap-2 rounded-full border border-[#D8E3C9] bg-[#E8F0D8] px-4 py-2 text-sm font-medium text-[#476B49]">
           <LogIn className="h-4 w-4" />
           Secure access
           </div>
-        <h1 className="max-w-2xl font-display text-4xl font-semibold leading-tight text-[#20312f] sm:text-5xl">
+        <h1 className="max-w-2xl font-display text-4xl font-semibold leading-tight text-[#1F3B2E] sm:text-5xl">
           Sign in to your personal plant analytics workspace.
         </h1>
-        <p className="max-w-2xl text-lg leading-8 text-[#526460]">
+        <p className="max-w-2xl text-lg leading-8 text-[#1F3B2E]">
           Each account gets isolated analyses, private dashboard statistics, and a protected history archive.
         </p>
           <div className="grid gap-4 sm:grid-cols-3">
@@ -107,12 +107,12 @@ export function LoginPage() {
           ].map((item) => {
             const Icon = item.icon;
             return (
-              <div key={item.title} className="rounded-3xl border border-[#dfe5d9] bg-[#f5f1e7] p-5 shadow-soft">
-                <div className="inline-flex h-11 w-11 items-center justify-center rounded-2xl bg-[#e8f3ef] text-[#347c70]">
+              <div key={item.title} className="rounded-3xl border border-[#D8E3C9] bg-[#D8E3C9] p-5 shadow-soft">
+                <div className="inline-flex h-11 w-11 items-center justify-center rounded-2xl bg-[#E8F0D8] text-[#476B49]">
                   <Icon className="h-5 w-5" />
                 </div>
-                <h2 className="mt-4 text-lg font-semibold text-[#20312f]">{item.title}</h2>
-                <p className="mt-2 text-sm leading-6 text-[#708079]">{item.copy}</p>
+                <h2 className="mt-4 text-lg font-semibold text-[#1F3B2E]">{item.title}</h2>
+                <p className="mt-2 text-sm leading-6 text-[#476B49]">{item.copy}</p>
               </div>
             );
           })}
@@ -120,12 +120,12 @@ export function LoginPage() {
         </div>
       </div>
 
-      <div className="h-full rounded-[2rem] border border-[#dfe5d9] bg-[#fffdf7] p-6 shadow-soft sm:p-8">
+      <div className="h-full rounded-[2rem] border border-[#D8E3C9] bg-[#FFFDF8] p-6 shadow-soft sm:p-8">
         <form className="space-y-5" onSubmit={handleSubmit}>
           <div>
-            <p className="text-sm font-semibold uppercase tracking-[0.3em] text-[#347c70]">Welcome back</p>
-            <h2 className="mt-3 text-3xl font-semibold text-[#20312f]">Log in</h2>
-            <p className="mt-2 text-sm leading-6 text-[#708079]">Use your account email and password to continue.</p>
+            <p className="text-sm font-semibold uppercase tracking-[0.3em] text-[#476B49]">Welcome back</p>
+            <h2 className="mt-3 text-3xl font-semibold text-[#1F3B2E]">Log in</h2>
+            <p className="mt-2 text-sm leading-6 text-[#476B49]">Use your account email and password to continue.</p>
           </div>
 
           <div className="space-y-3">
@@ -149,32 +149,32 @@ export function LoginPage() {
               </span>
               {loading ? 'Signing in...' : 'Continue with Google'}
             </button>
-            <div className="flex items-center gap-3 text-xs uppercase tracking-[0.25em] text-[#8a9890]">
-              <span className="h-px flex-1 bg-[#eef1eb]" />
+            <div className="flex items-center gap-3 text-xs uppercase tracking-[0.25em] text-[#476B49]">
+              <span className="h-px flex-1 bg-[#D8E3C9]" />
               or use email
-              <span className="h-px flex-1 bg-[#eef1eb]" />
+              <span className="h-px flex-1 bg-[#D8E3C9]" />
             </div>
           </div>
 
           {!googleClientId ? (
-            <p className="rounded-2xl border border-[#dfe5d9] bg-[#f5f1e7] px-4 py-3 text-sm text-[#708079]">
+            <p className="rounded-2xl border border-[#D8E3C9] bg-[#D8E3C9] px-4 py-3 text-sm text-[#476B49]">
               Add VITE_GOOGLE_CLIENT_ID to enable Google sign-in.
             </p>
           ) : null}
 
-          <label className="block space-y-2 text-sm text-[#526460]">
+          <label className="block space-y-2 text-sm text-[#1F3B2E]">
             <span>Email</span>
             <input
               type="email"
               value={email}
               onChange={(event) => setEmail(event.target.value)}
               required
-              className="w-full rounded-2xl border border-[#dfe5d9] bg-[#f5f1e7] px-4 py-3 text-[#20312f] outline-none transition placeholder:text-[#8a9890] focus:border-[#86c4b7]"
+              className="w-full rounded-2xl border border-[#D8E3C9] bg-[#D8E3C9] px-4 py-3 text-[#1F3B2E] outline-none transition placeholder:text-[#476B49] focus:border-[#D8E3C9]"
               placeholder="you@example.com"
             />
           </label>
 
-          <label className="block space-y-2 text-sm text-[#526460]">
+          <label className="block space-y-2 text-sm text-[#1F3B2E]">
             <span>Password</span>
             <input
               type="password"
@@ -182,12 +182,12 @@ export function LoginPage() {
               onChange={(event) => setPassword(event.target.value)}
               required
               minLength={8}
-              className="w-full rounded-2xl border border-[#dfe5d9] bg-[#f5f1e7] px-4 py-3 text-[#20312f] outline-none transition placeholder:text-[#8a9890] focus:border-[#86c4b7]"
+              className="w-full rounded-2xl border border-[#D8E3C9] bg-[#D8E3C9] px-4 py-3 text-[#1F3B2E] outline-none transition placeholder:text-[#476B49] focus:border-[#D8E3C9]"
               placeholder="Enter your password"
             />
           </label>
 
-          {error ? <p className="rounded-2xl border border-amber-400/20 bg-[#fff3d4] px-4 py-3 text-sm text-[#7a5200]">{error}</p> : null}
+          {error ? <p className="rounded-2xl border border-[#86A943]/30 bg-[#FFFDF8] px-4 py-3 text-sm text-[#1F3B2E]">{error}</p> : null}
 
           <button
             type="submit"
@@ -201,9 +201,9 @@ export function LoginPage() {
             <ArrowRight className="h-4 w-4" />
           </button>
 
-          <p className="text-center text-sm text-[#708079]">
+          <p className="text-center text-sm text-[#476B49]">
             No account yet?{' '}
-            <Link to="/register" className="font-semibold text-[#347c70] transition hover:text-[#347c70]">
+            <Link to="/register" className="font-semibold text-[#476B49] transition hover:text-[#476B49]">
               Create one
             </Link>
           </p>
