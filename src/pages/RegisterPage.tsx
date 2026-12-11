@@ -80,12 +80,12 @@ export function RegisterPage() {
 
   return (
     <PageContainer className="grid min-h-[calc(100vh-8rem)] items-stretch py-10 lg:grid-cols-2 lg:gap-10">
-      <div className="h-full rounded-[2rem] border border-[#dfe5d9] bg-[#fffdf7] p-6 shadow-soft sm:p-8">
+      <div className="h-full rounded-[2rem] border border-[#D8E3C9] bg-[#FFFDF8] p-6 shadow-soft sm:p-8">
         <form className="space-y-5" onSubmit={handleSubmit}>
           <div>
-            <p className="text-sm font-semibold uppercase tracking-[0.3em] text-[#347c70]">Create account</p>
-            <h1 className="mt-3 text-3xl font-semibold text-[#20312f]">Register</h1>
-            <p className="mt-2 text-sm leading-6 text-[#708079]">Set up your private workspace and start scanning plants.</p>
+            <p className="text-sm font-semibold uppercase tracking-[0.3em] text-[#476B49]">Create account</p>
+            <h1 className="mt-3 text-3xl font-semibold text-[#1F3B2E]">Register</h1>
+            <p className="mt-2 text-sm leading-6 text-[#476B49]">Set up your private workspace and start scanning plants.</p>
           </div>
 
           <div className="space-y-3">
@@ -109,20 +109,20 @@ export function RegisterPage() {
               </span>
               {loading ? 'Signing up...' : 'Continue with Google'}
             </button>
-            <div className="flex items-center gap-3 text-xs uppercase tracking-[0.25em] text-[#8a9890]">
-              <span className="h-px flex-1 bg-[#eef1eb]" />
+            <div className="flex items-center gap-3 text-xs uppercase tracking-[0.25em] text-[#476B49]">
+              <span className="h-px flex-1 bg-[#D8E3C9]" />
               or create with email
-              <span className="h-px flex-1 bg-[#eef1eb]" />
+              <span className="h-px flex-1 bg-[#D8E3C9]" />
             </div>
           </div>
 
           {!googleClientId ? (
-            <p className="rounded-2xl border border-[#dfe5d9] bg-[#f5f1e7] px-4 py-3 text-sm text-[#708079]">
+            <p className="rounded-2xl border border-[#D8E3C9] bg-[#D8E3C9] px-4 py-3 text-sm text-[#476B49]">
               Add VITE_GOOGLE_CLIENT_ID to enable Google sign-in.
             </p>
           ) : null}
 
-          <label className="block space-y-2 text-sm text-[#526460]">
+          <label className="block space-y-2 text-sm text-[#1F3B2E]">
             <span>Name</span>
             <input
               type="text"
@@ -130,24 +130,24 @@ export function RegisterPage() {
               onChange={(event) => setName(event.target.value)}
               required
               minLength={2}
-              className="w-full rounded-2xl border border-[#dfe5d9] bg-[#f5f1e7] px-4 py-3 text-[#20312f] outline-none transition placeholder:text-[#8a9890] focus:border-[#86c4b7]"
+              className="w-full rounded-2xl border border-[#D8E3C9] bg-[#D8E3C9] px-4 py-3 text-[#1F3B2E] outline-none transition placeholder:text-[#476B49] focus:border-[#D8E3C9]"
               placeholder="Your name"
             />
           </label>
 
-          <label className="block space-y-2 text-sm text-[#526460]">
+          <label className="block space-y-2 text-sm text-[#1F3B2E]">
             <span>Email</span>
             <input
               type="email"
               value={email}
               onChange={(event) => setEmail(event.target.value)}
               required
-              className="w-full rounded-2xl border border-[#dfe5d9] bg-[#f5f1e7] px-4 py-3 text-[#20312f] outline-none transition placeholder:text-[#8a9890] focus:border-[#86c4b7]"
+              className="w-full rounded-2xl border border-[#D8E3C9] bg-[#D8E3C9] px-4 py-3 text-[#1F3B2E] outline-none transition placeholder:text-[#476B49] focus:border-[#D8E3C9]"
               placeholder="you@example.com"
             />
           </label>
 
-          <label className="block space-y-2 text-sm text-[#526460]">
+          <label className="block space-y-2 text-sm text-[#1F3B2E]">
             <span>Password</span>
             <input
               type="password"
@@ -155,12 +155,12 @@ export function RegisterPage() {
               onChange={(event) => setPassword(event.target.value)}
               required
               minLength={8}
-              className="w-full rounded-2xl border border-[#dfe5d9] bg-[#f5f1e7] px-4 py-3 text-[#20312f] outline-none transition placeholder:text-[#8a9890] focus:border-[#86c4b7]"
+              className="w-full rounded-2xl border border-[#D8E3C9] bg-[#D8E3C9] px-4 py-3 text-[#1F3B2E] outline-none transition placeholder:text-[#476B49] focus:border-[#D8E3C9]"
               placeholder="Create a secure password"
             />
           </label>
 
-          {error ? <p className="rounded-2xl border border-amber-400/20 bg-[#fff3d4] px-4 py-3 text-sm text-[#7a5200]">{error}</p> : null}
+          {error ? <p className="rounded-2xl border border-[#86A943]/30 bg-[#FFFDF8] px-4 py-3 text-sm text-[#1F3B2E]">{error}</p> : null}
 
           <button
             type="submit"
@@ -174,16 +174,16 @@ export function RegisterPage() {
             <ArrowRight className="h-4 w-4" />
           </button>
 
-          <p className="text-center text-sm text-[#708079]">
+          <p className="text-center text-sm text-[#476B49]">
             Already registered?{' '}
-            <Link to="/login" className="font-semibold text-[#347c70] transition hover:text-[#347c70]">
+            <Link to="/login" className="font-semibold text-[#476B49] transition hover:text-[#476B49]">
               Sign in
             </Link>
           </p>
         </form>
       </div>
 
-      <div className="flex h-full flex-col rounded-[2rem] border border-[#dfe5d9] bg-[#fffdf7] p-3 shadow-soft">
+      <div className="flex h-full flex-col rounded-[2rem] border border-[#D8E3C9] bg-[#FFFDF8] p-3 shadow-soft">
         <BotanicalImage
           alt="Tropical leaves with soft morning light"
           label="Grow with confidence"
@@ -192,14 +192,14 @@ export function RegisterPage() {
           src="https://images.unsplash.com/photo-1512428813834-c702c7702b78?auto=format&fit=crop&w=1100&q=85"
         />
         <div className="space-y-6 px-3 pb-3 pt-6">
-          <div className="inline-flex items-center gap-2 rounded-full border border-[#b5ddd3] bg-[#eef8f5] px-4 py-2 text-sm font-medium text-[#347c70]">
+          <div className="inline-flex items-center gap-2 rounded-full border border-[#D8E3C9] bg-[#E8F0D8] px-4 py-2 text-sm font-medium text-[#476B49]">
           <UserPlus className="h-4 w-4" />
           Private data workspace
           </div>
-        <h2 className="max-w-2xl font-display text-4xl font-semibold leading-tight text-[#20312f] sm:text-5xl">
+        <h2 className="max-w-2xl font-display text-4xl font-semibold leading-tight text-[#1F3B2E] sm:text-5xl">
           Each user gets their own analysis archive and dashboard metrics.
         </h2>
-        <p className="max-w-2xl text-lg leading-8 text-[#526460]">
+        <p className="max-w-2xl text-lg leading-8 text-[#1F3B2E]">
           The backend stores a `userId` on every plant analysis, and the frontend only displays the signed-in user’s data.
         </p>
           <div className="grid gap-4 sm:grid-cols-3">
@@ -210,12 +210,12 @@ export function RegisterPage() {
           ].map((item) => {
             const Icon = item.icon;
             return (
-              <div key={item.title} className="rounded-3xl border border-[#dfe5d9] bg-[#f5f1e7] p-5 shadow-soft">
-                <div className="inline-flex h-11 w-11 items-center justify-center rounded-2xl bg-[#e8f3ef] text-[#347c70]">
+              <div key={item.title} className="rounded-3xl border border-[#D8E3C9] bg-[#D8E3C9] p-5 shadow-soft">
+                <div className="inline-flex h-11 w-11 items-center justify-center rounded-2xl bg-[#E8F0D8] text-[#476B49]">
                   <Icon className="h-5 w-5" />
                 </div>
-                <h3 className="mt-4 text-lg font-semibold text-[#20312f]">{item.title}</h3>
-                <p className="mt-2 text-sm leading-6 text-[#708079]">{item.copy}</p>
+                <h3 className="mt-4 text-lg font-semibold text-[#1F3B2E]">{item.title}</h3>
+                <p className="mt-2 text-sm leading-6 text-[#476B49]">{item.copy}</p>
               </div>
             );
           })}
