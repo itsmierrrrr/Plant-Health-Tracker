@@ -5,7 +5,7 @@
 :root {
   color-scheme: light;
   font-family: 'Manrope', system-ui, sans-serif;
-  background: #f8f3e8;
+  background: #FFFDF8;
 }
 
 html {
@@ -17,10 +17,10 @@ body {
   min-width: 320px;
   min-height: 100vh;
   background:
-    radial-gradient(circle at 12% 0%, rgba(233, 185, 73, 0.14), transparent 25rem),
-    radial-gradient(circle at 90% 10%, rgba(52, 124, 112, 0.12), transparent 28rem),
-    #f8f3e8;
-  color: #20312f;
+    radial-gradient(circle at 12% 0%, rgba(232, 240, 216, 0.14), transparent 25rem),
+    radial-gradient(circle at 90% 10%, rgba(71, 107, 73, 0.12), transparent 28rem),
+    #FFFDF8;
+  color: #1F3B2E;
 }
 
 * {
@@ -33,24 +33,24 @@ img {
 }
 
 ::selection {
-  background: rgba(52, 124, 112, 0.22);
-  color: #20312f;
+  background: rgba(71, 107, 73, 0.22);
+  color: #1F3B2E;
 }
 
 @layer components {
   .glass-panel {
-    @apply rounded-3xl border border-[#dfe5d9] bg-[#fffdf7] shadow-soft;
+    @apply rounded-3xl border border-[#D8E3C9] bg-[#FFFDF8] shadow-soft;
   }
 
   .meadow-card {
-    @apply border border-[#dfe5d9] bg-[#fffdf7] shadow-soft;
+    @apply border border-[#D8E3C9] bg-[#FFFDF8] shadow-soft;
     transition: transform 300ms ease, box-shadow 300ms ease, border-color 300ms ease;
   }
 
   .meadow-card:hover {
     transform: translateY(-4px);
-    border-color: rgba(52, 124, 112, 0.35);
-    box-shadow: 0 24px 60px rgba(32, 49, 47, 0.12);
+    border-color: rgba(71, 107, 73, 0.35);
+    box-shadow: 0 24px 60px rgba(31, 59, 46, 0.12);
   }
 
   .float-gently {
@@ -96,7 +96,7 @@ img {
   .meadow-button:hover,
   .meadow-button-secondary:hover {
     transform: translateY(-2px);
-    box-shadow: 0 14px 28px rgba(32, 49, 47, 0.14);
+    box-shadow: 0 14px 28px rgba(31, 59, 46, 0.14);
   }
 
   .meadow-button:hover::after,
@@ -110,14 +110,14 @@ img {
   }
 
   .meadow-button {
-    background: #347c70 !important;
-    color: #fffdf7 !important;
+    background: #476B49 !important;
+    color: #FFFDF8 !important;
   }
 
   .meadow-button-secondary {
-    border-color: #b5ddd3 !important;
-    background: #eef8f5 !important;
-    color: #21564e !important;
+    border-color: #D8E3C9 !important;
+    background: #E8F0D8 !important;
+    color: #1F3B2E !important;
   }
 
   .footer-icon-link {
@@ -126,18 +126,18 @@ img {
     width: 2.5rem;
     align-items: center;
     justify-content: center;
-    border: 1px solid #dfe5d9;
+    border: 1px solid #D8E3C9;
     border-radius: 9999px;
-    color: #347c70;
-    background: #eef8f5;
+    color: #476B49;
+    background: #E8F0D8;
     transition: transform 220ms ease, color 220ms ease, background-color 220ms ease, box-shadow 220ms ease;
   }
 
   .footer-icon-link:hover {
     transform: translateY(-3px) rotate(-4deg);
-    color: #fffdf7;
-    background: #347c70;
-    box-shadow: 0 10px 20px rgba(52, 124, 112, 0.2);
+    color: #FFFDF8;
+    background: #476B49;
+    box-shadow: 0 10px 20px rgba(71, 107, 73, 0.2);
   }
 }
 
@@ -155,7 +155,7 @@ button:focus-visible,
 a:focus-visible,
 input:focus-visible,
 select:focus-visible {
-  outline: 3px solid rgba(217, 119, 97, 0.55);
+  outline: 3px solid rgba(134, 169, 67, 0.55);
   outline-offset: 3px;
 }
 
