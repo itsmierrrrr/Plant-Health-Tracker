@@ -4,38 +4,38 @@ export default {
         extend: {
             colors: {
                 brand: {
-                    50: '#eef8f5',
-                    100: '#d8eee8',
-                    200: '#b5ddd3',
-                    300: '#86c4b7',
-                    400: '#5aa496',
-                    500: '#347c70',
-                    600: '#28685e',
-                    700: '#21564e',
-                    800: '#1c443f',
-                    900: '#173a36'
+                    50: '#E8F0D8',
+                    100: '#E8F0D8',
+                    200: '#D8E3C9',
+                    300: '#D8E3C9',
+                    400: '#86A943',
+                    500: '#476B49',
+                    600: '#476B49',
+                    700: '#1F3B2E',
+                    800: '#1F3B2E',
+                    900: '#1F3B2E'
                 },
                 leaf: {
-                    50: '#eef8f5',
-                    100: '#d8eee8',
-                    200: '#b5ddd3',
-                    300: '#86c4b7',
-                    400: '#347c70',
-                    500: '#28685e',
-                    600: '#21564e',
-                    700: '#1c443f',
-                    800: '#173a36',
-                    900: '#122f2c'
+                    50: '#E8F0D8',
+                    100: '#E8F0D8',
+                    200: '#D8E3C9',
+                    300: '#D8E3C9',
+                    400: '#476B49',
+                    500: '#476B49',
+                    600: '#1F3B2E',
+                    700: '#1F3B2E',
+                    800: '#1F3B2E',
+                    900: '#1F3B2E'
                 },
-                cream: '#fffdf7'
+                cream: '#FFFDF8'
             },
             boxShadow: {
-                soft: '0 20px 60px rgba(32, 49, 47, 0.10)',
-                lift: '0 14px 40px rgba(32, 49, 47, 0.14)'
+                soft: '0 20px 60px rgba(31, 59, 46, 0.10)',
+                lift: '0 14px 40px rgba(31, 59, 46, 0.14)'
             },
             backgroundImage: {
-                'hero-glow': 'radial-gradient(circle at top left, rgba(233, 185, 73, 0.20), transparent 42%), radial-gradient(circle at 80% 10%, rgba(52, 124, 112, 0.18), transparent 30%)',
-                'mesh': 'linear-gradient(rgba(32,49,47,0.04) 1px, transparent 1px), linear-gradient(90deg, rgba(32,49,47,0.04) 1px, transparent 1px)'
+                'hero-glow': 'radial-gradient(circle at top left, rgba(232, 240, 216, 0.20), transparent 42%), radial-gradient(circle at 80% 10%, rgba(71, 107, 73, 0.18), transparent 30%)',
+                'mesh': 'linear-gradient(rgba(31,59,46,0.04) 1px, transparent 1px), linear-gradient(90deg, rgba(31,59,46,0.04) 1px, transparent 1px)'
             },
             keyframes: {
                 float: {
